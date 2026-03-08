@@ -40,3 +40,11 @@ export default App
 // Email is filled (not just spaces)
 // Password length is ≥ 6
 // “I agree” checkbox is checked
+
+
+// git init
+// git add README.md
+// git commit -m "first commit"
+// git branch -M main
+// git remote add origin https://github.com/gurramsivabhavana888/Reactjs.git
+// git push -u origin main
